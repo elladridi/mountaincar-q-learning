@@ -69,7 +69,5 @@ The agent bins continuous position and velocity into a two-dimensional grid and 
 - Chavali et al. (2022), [Modelling a Reinforcement Learning Agent For Mountain Car Problem Using Q-Learning With Tabular Discretization](https://doi.org/10.1109/MysuruCon55714.2022.9972352).
 - Farama Foundation, [MountainCar documentation](https://gymnasium.farama.org/environments/classic_control/mountain_car/).
 
-## Academic team
 
-4DAS 1 — Souhaib Bouallegui, Youssef Kaddech, Abubaker Almokhtar, Aymen Alnsiri, Ella Dridi, and Jed Chihi.
 
