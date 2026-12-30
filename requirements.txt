@@ -1,2 +1,3 @@
+# Dependencies for the command-line runner and tests
 gymnasium[classic-control]>=1.0,<2
 numpy>=1.26,<3
