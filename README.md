@@ -70,4 +70,3 @@ The agent bins continuous position and velocity into a two-dimensional grid and 
 - Farama Foundation, [MountainCar documentation](https://gymnasium.farama.org/environments/classic_control/mountain_car/).
 
 
-
