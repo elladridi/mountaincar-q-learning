@@ -1,3 +1,4 @@
+# Additional dependencies for the interactive notebook
 -r requirements.txt
 ipython
 jupyterlab
