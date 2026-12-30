@@ -1,0 +1,7 @@
+-r requirements.txt
+ipython
+jupyterlab
+pandas>=2.2,<3
+matplotlib
+seaborn
+pillow
