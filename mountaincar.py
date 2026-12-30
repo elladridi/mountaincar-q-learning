@@ -1,4 +1,8 @@
-"""Tabular Q-learning experiments for Gymnasium's MountainCar-v0."""
+"""Train and evaluate tabular Q-learning on Gymnasium MountainCar-v0.
+
+Run `python mountaincar.py --help` for experiment options. Selected policies,
+training histories, test metrics, and settings are saved to the output folder.
+"""
 
 import argparse
 import csv
