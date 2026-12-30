@@ -1,3 +1,5 @@
+"""Tests for state encoding, Q-updates, and frozen-policy evaluation."""
+
 import unittest
 
 import numpy as np
